@@ -1,0 +1,23 @@
+ 
+ .myheader{
+   font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;
+ }
+ 
+ h1 {
+    font-size: 3rem;
+    color: #00ffff;
+    cursor: pointer;
+    transition: all 0.3s ease; /* انیمیشن نرم */
+  }
+ 
+ h1:hover {
+    font-size: 3rem;          /* بزرگ‌تر شدن */
+    color: #ff4081;           /* تغییر رنگ */
+    text-shadow: 0 0 15px #ff4081, 0 0 30px #ff4081; /* جلوه نورانی */
+  }

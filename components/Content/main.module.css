@@ -1,0 +1,41 @@
+
+p{
+font-size: 20px;
+
+}
+.matn{
+text-align: center;
+font-family: Arial, sans-serif;
+font-size: 20px;
+direction: rtl;
+margin: 50px;
+margin-top: 70px;
+ font-size: 30px;
+    color: #00ffff;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #090505;
+    padding: 10px;
+  
+
+
+}
+
+.matn:hover{
+transform: scale(1.1); 
+    color: #ff4081;        
+    text-shadow: 0 0 10px #bb1fa9, 0 0 20px #ff4081; 
+    font-size: 60px;
+    z-index: 10;     
+         
+
+
+
+}
+
+
+
